@@ -2,8 +2,6 @@
 content_type: page
 description: This section provides selected web links on Romantic-era fiction and
   its historical and cultural contexts.
-hide_download: true
-hide_download_original: null
 learning_resource_types: []
 ocw_type: CourseSection
 title: Related Resources
@@ -20,21 +18,21 @@ If you’re interested in learning more about Romantic-era fiction and its histo
   
 The Jane Austen Information Page (Henry Churchyard)
 
-[http://www.pemberley.com/janeinfo/](http://www.pemberley.com/janeinfo/)
+{{% resource_link "db2355cb-1aad-411b-a67f-d728dfddd164" "http://www.pemberley.com/janeinfo/" %}}
 
   
 The Edgeworth Website (John McGerr)
 
-[http://homepage.tinet.ie/~jmac/](http://homepage.tinet.ie/~jmac/)
+{{% resource_link "f02ddee0-89bb-4baf-b675-61a378b0dec6" "http://homepage.tinet.ie/~jmac/" %}}
 
   
 Mary Wollstonecraft Shelley Chronology and Resource Site (Shannon Lawson)
 
-[http://www.rc.umd.edu/reference/chronologies/mschronology/mws.html](http://www.rc.umd.edu/reference/chronologies/mschronology/mws.html)
+{{% resource_link "37565857-c0c7-41c9-9d20-f27108570d1d" "http://www.rc.umd.edu/reference/chronologies/mschronology/mws.html" %}}
 
 **Historical/Cultural Context**
 
   
 The Regency Fashion Page (Cathy Decker)
 
-[http://regencyfashion.org/](http://regencyfashion.org/)
+{{% resource_link "53906abe-9dcc-4c9e-b175-3b117889d6b5" "http://regencyfashion.org/" %}}

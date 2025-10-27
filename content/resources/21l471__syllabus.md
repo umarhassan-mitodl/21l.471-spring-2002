@@ -5,8 +5,6 @@ description: This syllabus provides a course description and information on cour
 file: /courses/21l-471-major-english-novels-reading-romantic-fiction-spring-2002/38bfd39c522d2ffbbe517da2a1f4ec27_21L471__syllabus.pdf
 file_size: 217788
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types: []
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/
 ocw_type: OCWFile

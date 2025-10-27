@@ -2,8 +2,6 @@
 content_type: page
 description: This syllabus section provides the course description and information
   on meeting times, requirements, and a statement on plagiarism.
-hide_download: true
-hide_download_original: null
 learning_resource_types: []
 ocw_type: CourseSection
 title: Syllabus
@@ -32,6 +30,6 @@ For each essay assignment, I will distribute a handout detailing requirements an
 Statement on Plagiarism
 -----------------------
 
-Plagiarism - use of another's intellectual work without acknowledgement - is a serious offense. It is the policy of the Literature Faculty that students who plagiarize will receive an F in the subject, and that the instructor will forward the case to the Committee on Discipline. Full acknowledgement for all information obtained from sources outside the classroom must be clearly stated in all written work submitted. All ideas, arguments, and direct phrasings taken from someone else's work must be identified and properly footnoted. Quotations from other sources must be clearly marked as distinct from the student's own work. For further guidance on the proper forms of attribution consult the style guides and the MIT Website on Plagiarism located at: [http://cmsw.mit.edu/writing-and-communication-center/avoiding-plagiarism/](http://cmsw.mit.edu/writing-and-communication-center/avoiding-plagiarism/).
+Plagiarism - use of another's intellectual work without acknowledgement - is a serious offense. It is the policy of the Literature Faculty that students who plagiarize will receive an F in the subject, and that the instructor will forward the case to the Committee on Discipline. Full acknowledgement for all information obtained from sources outside the classroom must be clearly stated in all written work submitted. All ideas, arguments, and direct phrasings taken from someone else's work must be identified and properly footnoted. Quotations from other sources must be clearly marked as distinct from the student's own work. For further guidance on the proper forms of attribution consult the style guides and the MIT Website on Plagiarism located at: {{% resource_link "6147cac2-26e0-4285-9eca-7ca7d4147026" "http://cmsw.mit.edu/writing-and-communication-center/avoiding-plagiarism/" %}}.
 
-MIT's academic honesty policy can be found at the following link: [http://policies-procedures.mit.edu/academic-misconduct-and-dishonesty/](http://policies-procedures.mit.edu/academic-misconduct-and-dishonesty/)
+MIT's academic honesty policy can be found at the following link: {{% resource_link "2aa78318-daf4-4b70-9913-9ddbaf1f26c4" "http://policies-procedures.mit.edu/academic-misconduct-and-dishonesty/" %}}
